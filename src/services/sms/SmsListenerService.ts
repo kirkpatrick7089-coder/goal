@@ -2,6 +2,7 @@ import { NativeModules, NativeEventEmitter, PermissionsAndroid, Platform } from 
 import SmsParserService from './SmsParserService';
 import TransactionService from '@services/transaction/TransactionService';
 import { Transaction } from '@models/types';
+import DatabaseService from '@services/database/DatabaseService';
 
 const SmsListener = NativeModules.SmsListener;
 
